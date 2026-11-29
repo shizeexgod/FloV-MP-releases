@@ -1,10 +1,10 @@
 # FloV:MP — установка сервера
 
-Актуальная версия — **1.1.3** ([что нового](../../releases/latest)).
+Актуальная версия — **1.1.4** ([что нового](https://github.com/shizeexgod/FloV-MP-releases/releases/latest)).
 
 ## Как установить
 
-1. Скачайте [`flovmp-setup.zip`](flovmp-setup.zip) (кнопка **Download raw file** справа вверху).
+1. Скачайте [`flovmp-setup.zip`](https://github.com/shizeexgod/FloV-MP-releases/releases/latest/download/flovmp-setup.zip) из последнего релиза.
 2. Распакуйте архив куда удобно — например, на Рабочий стол. В нём два файла:
    - `FloVMP-Setup.cmd` — установка и обновление сервера (Windows);
    - `ИНСТРУКЦИЯ.txt` — полная инструкция: Windows, Linux, обновление, ошибки.
