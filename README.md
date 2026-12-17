@@ -1,6 +1,6 @@
 # FloV:MP — установка сервера
 
-Актуальная версия — **1.1.5** ([что нового](https://github.com/shizeexgod/FloV-MP-releases/releases/latest)).
+Актуальная версия — **1.1.6** ([что нового](https://github.com/shizeexgod/FloV-MP-releases/releases/latest)).
 
 ## Как установить
 
